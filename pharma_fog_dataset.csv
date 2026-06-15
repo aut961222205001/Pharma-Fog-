@@ -1,0 +1,9 @@
+Patient_ID,Age,Gender,Drug_A,Drug_B,Dosage_A_mg,Dosage_B_mg,Liver_Function,Kidney_Function,Food_Intake,Interaction_Risk
+P001,65,M,Warfarin,Aspirin,5,75,Moderate,Normal,Alcohol,High
+P002,58,F,Metformin,Insulin,500,10,Normal,Low,Normal,Medium
+P003,72,M,Atorvastatin,Clarithromycin,20,250,Severe,Low,Grapefruit,High
+P004,60,F,Metformin,Aspirin,500,75,Normal,Normal,Normal,Low
+P005,75,M,Warfarin,Clarithromycin,5,250,Severe,Low,Alcohol,High
+P006,55,F,Atorvastatin,Insulin,20,8,Normal,Normal,Normal,Low
+P007,68,M,Metformin,Warfarin,500,5,Moderate,Low,Grapefruit,Medium
+P008,70,F,Aspirin,Clarithromycin,75,250,Moderate,Normal,Normal,Medium

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharma-Fog Eradicator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f9;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        input, select {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+        button {
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            width: 95%;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Pharma-Fog Risk Analyzer</h2>
+
+    <form method="POST">
+        <input type="text" name="drug1" placeholder="Drug 1" required>
+        <input type="text" name="drug2" placeholder="Drug 2" required>
+
+        <select name="liver">
+            <option>Normal</option>
+            <option>Moderate</option>
+            <option>Severe</option>
+        </select>
+
+        <select name="kidney">
+            <option>Normal</option>
+            <option>Low</option>
+        </select>
+
+        <select name="food">
+            <option>Normal</option>
+            <option>Alcohol</option>
+            <option>Grapefruit</option>
+        </select>
+
+        <button type="submit">Analyze Risk</button>
+    </form>
+
+    {% if result %}
+    <div class="result">
+        <h3>Analysis Result</h3>
+        <p><b>Drug Combination:</b> {{ result.drug1 }} + {{ result.drug2 }}</p>
+        <p><b>Risk Level:</b> {{ result.risk }}</p>
+        <p><b>Risk Score:</b> {{ result.score }}%</p>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
